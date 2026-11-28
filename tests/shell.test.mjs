@@ -37,7 +37,7 @@ test('el peso del shell que dicen el README y los comentarios es el real', () =>
     const kb = Math.round(bytes / 1024);
 
     const mentions = [
-        ['README.md', /El sitio entero pesa (\d+) KB/],
+        ['README.md', /La app pesa (\d+) KB/],
         ['sw.js', /El sitio pesa (\d+) KB/],
         ['src/js/offline.js', /guardar (\d+) KB/],
     ];
