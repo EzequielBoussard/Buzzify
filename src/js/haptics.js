@@ -24,7 +24,8 @@ export const initHaptics = (toggle) => {
 
     const render = () => {
         toggle.setAttribute('aria-pressed', String(enabled));
-        toggle.setAttribute('aria-label', t(enabled ? 'hapticsOff' : 'hapticsOn'));
+        // Con aria-pressed el nombre no cambia: el lector ya anuncia el estado.
+        toggle.setAttribute('aria-label', t('haptics'));
     };
 
     toggle.addEventListener('click', () => {
