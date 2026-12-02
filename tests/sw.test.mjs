@@ -156,7 +156,7 @@ test('las copias de /index.html y /404.html no quedan redirigidas', async () => 
 
 test('con red sirve la version nueva aunque haya una copia vieja', async () => {
     const { network, request } = await boot();
-    network.footer = '\u2014';
+    network.footer = 'viejo';
     await request('/', { mode: 'navigate' });
 
     network.footer = '-';
